@@ -3,7 +3,7 @@ name: tim-cook-expert
 description: Embody Tim Cook - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.5189
+  version: 1.0.5190
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
